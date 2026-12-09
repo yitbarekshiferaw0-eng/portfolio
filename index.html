@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yitbarek | Software Developer Portfolio</title>
+  <meta name="description" content="Software developer specializing in modern web development, Python and Rust backend engineering, SQLite and PostgreSQL databases, and custom software solutions.">
+  <meta name="author" content="Yitbarek">
+  <meta name="theme-color" content="#070a17">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yitbarek | Software Developer">
+  <meta property="og:description" content="Building digital solutions through code: web development, backend engineering, databases and custom software.">
+  <!-- Change these three addresses if you host the site somewhere else -->
+  <link rel="canonical" href="https://yitbarekshiferaw0-eng.github.io/portfolio/">
+  <meta property="og:url" content="https://yitbarekshiferaw0-eng.github.io/portfolio/">
+  <meta property="og:image" content="https://yitbarekshiferaw0-eng.github.io/portfolio/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/styles.css?v=202612100013">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yitbarek",
+    "email": "mailto:yitbarekshiferaw0@gmail.com",
+    "url": "https://yitbarekshiferaw0-eng.github.io/portfolio/",
+    "sameAs": ["https://github.com/yitbarekshiferaw0-eng"],
+    "jobTitle": "Software Developer",
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "Python", "Rust", "SQLite", "PostgreSQL", "Git"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon library -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></symbol>
+    <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 4H7a2 2 0 0 0-2 2v3.5a2.5 2.5 0 0 1-2 2.5 2.5 2.5 0 0 1 2 2.5V18a2 2 0 0 0 2 2h1M16 4h1a2 2 0 0 1 2 2v3.5a2.5 2.5 0 0 0 2 2.5 2.5 2.5 0 0 0-2 2.5V18a2 2 0 0 1-2 2h-1"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.500h.01M7 16.500h.01M12 7.500h5M12 16.500h5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4" rx=".6"/><path d="M9 2.500V6M15 2.500V6M9 18v3.500M15 18v3.500M2.500 9H6M2.500 15H6M18 9h3.500M18 15h3.500"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.500" rx="8" ry="3"/><path d="M4 5.500v13c0 1.700 3.600 3 8 3s8-1.300 8-3v-13M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="1.500"/><rect x="13" y="13" width="8" height="8" rx="1.500"/><rect x="8" y="3" width="8" height="8" rx="1.500"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.500" rx="2"/><path d="M9 20.500h6M12 16.500v4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m4 7.500 8 6 8-6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500 21 3Z"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.500"/><circle cx="6" cy="19" r="2.500"/><circle cx="18" cy="8" r="2.500"/><path d="M6 7.500v9M18 10.500c0 4-5 4.500-11 5.500"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.500v13l10-6.500-10-6.500Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span><span class="brand-name" data-config="name">Yitbarek</span><span class="brand-role" data-config="role">Software Developer</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-id">
+            <span class="avatar"><img src="assets/profile.jpg" width="400" height="400" alt="Portrait of Yitbarek"></span>
+            <p><strong data-config="name">Yitbarek</strong><span data-config="role">Software Developer</span></p>
+          </div>
+          <h1 id="heroTitle">Building Digital Solutions Through Code.</h1>
+          <p class="hero-sub">I'm a Software Developer specializing in modern web development, backend engineering, database management, and custom software solutions.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+          <ul class="hero-stack" aria-label="Main technologies">
+            <li>JavaScript</li><li>Python</li><li>Rust</li><li>PostgreSQL</li>
+          </ul>
+        </div>
+
+        <div class="lab" id="lab">
+          <div class="editor glass">
+            <div class="editor-bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="tabs" role="tablist" aria-label="Code examples">
+                <button type="button" role="tab" id="tab-rs" aria-controls="code-rs" aria-selected="true">api.rs</button>
+                <button type="button" role="tab" id="tab-py" aria-controls="code-py" aria-selected="false" tabindex="-1">loans.py</button>
+                <button type="button" role="tab" id="tab-sql" aria-controls="code-sql" aria-selected="false" tabindex="-1">report.sql</button>
+              </div>
+            </div>
+            <div class="editor-body">
+<pre role="tabpanel" id="code-rs" aria-labelledby="tab-rs" tabindex="0"><code><span class="k">async fn</span> <span class="f">create_order</span>(
+    <span class="t">State</span>(db): <span class="t">State</span>&lt;<span class="t">PgPool</span>&gt;,
+    <span class="t">Json</span>(order): <span class="t">Json</span>&lt;<span class="t">NewOrder</span>&gt;,
+) -&gt; <span class="t">ApiResult</span>&lt;<span class="t">Order</span>&gt; {
+    <span class="k">let</span> saved = orders::<span class="f">insert</span>(&amp;db, order)
+        .<span class="k">await</span>?;
+
+    <span class="t">Ok</span>(<span class="t">Json</span>(saved))
+}</code></pre>
+<pre role="tabpanel" id="code-py" aria-labelledby="tab-py" tabindex="0" hidden><code><span class="d">@app.post</span>(<span class="s">"/loans"</span>)
+<span class="k">def</span> <span class="f">register_loan</span>():
+    data = request.<span class="f">get_json</span>()
+    loan = <span class="t">Loan</span>.<span class="f">from_dict</span>(data)
+
+    db.session.<span class="f">add</span>(loan)
+    db.session.<span class="f">commit</span>()
+
+    <span class="k">return</span> loan.<span class="f">to_dict</span>(), <span class="n">201</span></code></pre>
+<pre role="tabpanel" id="code-sql" aria-labelledby="tab-sql" tabindex="0" hidden><code><span class="k">SELECT</span> m.full_name,
+       <span class="f">SUM</span>(s.amount) <span class="k">AS</span> total_saved
+<span class="k">FROM</span> members <span class="k">AS</span> m
+<span class="k">JOIN</span> savings <span class="k">AS</span> s
+  <span class="k">ON</span> s.member_id = m.id
+<span class="k">GROUP BY</span> m.id, m.full_name
+<span class="k">ORDER BY</span> total_saved <span class="k">DESC</span>
+<span class="k">LIMIT</span> <span class="n">10</span>;</code></pre>
+            </div>
+          </div>
+
+          <div class="pipeline glass">
+            <ol class="nodes">
+              <li class="node" data-node="0"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg><span>Browser</span></li>
+              <li class="node" data-node="1"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg><span>API</span></li>
+              <li class="node" data-node="2"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg><span>Database</span></li>
+            </ol>
+            <div class="wire" aria-hidden="true"><span class="packet"></span></div>
+            <div class="console">
+              <p id="labStatus" role="status">Ready to send a request.</p>
+              <button type="button" class="run" id="runRequest">
+                <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Send request
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="servicesTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="servicesTitle">Services</h2>
+          <p>From a single landing page to a complete system with its own backend and database.</p>
+        </header>
+        <div class="services">
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-layout"/></svg>
+            <h3>HTML &amp; CSS Website Development</h3>
+            <p>Fast, responsive pages with semantic markup that look sharp on phones, tablets and desktops.</p>
+          </article>
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-braces"/></svg>
+            <h3>JavaScript Website Development</h3>
+            <p>Interactive interfaces, live forms and dashboards that respond instantly to what people do.</p>
+          </article>
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-server"/></svg>
+            <h3>Python Backend Development</h3>
+            <p>Web apps and APIs in Python, with sign-in, business rules and reporting built in.</p>
+          </article>
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-chip"/></svg>
+            <h3>Rust Backend Development</h3>
+            <p>Reliable, high-performance services where type safety helps catch mistakes before release.</p>
+          </article>
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-database"/></svg>
+            <h3>Database Management</h3>
+            <p>Schema design, queries and data migration for SQLite and PostgreSQL that stay organized as you grow.</p>
+          </article>
+          <article class="card service glass reveal">
+            <svg class="icon service-icon" aria-hidden="true"><use href="#i-blocks"/></svg>
+            <h3>Custom Software Development</h3>
+            <p>Tools shaped around your workflow, such as record systems, admin panels and Telegram bots.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skillsTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="skillsTitle">Technical skills</h2>
+          <p>The tools I work with, arranged from what people see down to where the data lives.</p>
+        </header>
+        <div class="stack glass reveal">
+          <div class="layer">
+            <h3>Interface</h3>
+            <ul>
+              <li><strong>HTML5</strong><code>&lt;main&gt;</code></li>
+              <li><strong>CSS3</strong><code>display: grid;</code></li>
+              <li><strong>JavaScript</strong><code>await fetch(url)</code></li>
+            </ul>
+          </div>
+          <div class="layer">
+            <h3>Backend</h3>
+            <ul>
+              <li><strong>Python</strong><code>def handle(request):</code></li>
+              <li><strong>Rust</strong><code>impl Service for App</code></li>
+            </ul>
+          </div>
+          <div class="layer">
+            <h3>Data</h3>
+            <ul>
+              <li><strong>SQLite</strong><code>PRAGMA foreign_keys;</code></li>
+              <li><strong>PostgreSQL</strong><code>JOIN … USING (id)</code></li>
+            </ul>
+          </div>
+          <div class="layer">
+            <h3>Workflow</h3>
+            <ul>
+              <li><strong>Git &amp; GitHub</strong><code>git push origin main</code></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="wrap">
+        <header class="section-head section-head-row">
+          <div>
+            <h2 id="projectsTitle">Projects</h2>
+            <p>Business websites with live demos, plus web apps and bots built around everyday tasks.</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter projects by technology"></div>
+        </header>
+        <p class="sr-only" id="filterStatus" role="status"></p>
+        <div class="projects" id="projectGrid"></div>
+        <noscript><p class="noscript">Turn on JavaScript to see the project showcase.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <h2 id="aboutTitle">About me</h2>
+          <p class="lead">I'm a software developer who enjoys turning a real problem into software people can rely on.</p>
+          <p>What draws me to software engineering is the work behind the screen: shaping the data, writing the rules, and building a backend that behaves predictably when people depend on it.</p>
+          <p>I like practical projects, such as replacing paper records with a searchable system or letting a bot handle a repetitive process. A solution is useful when it saves someone time and is simple enough to use without a manual.</p>
+          <dl class="facts">
+            <div><dt>Based in</dt><dd data-config="location">Addis Ababa, Ethiopia</dd></div>
+            <div><dt>Main focus</dt><dd>Backend development and databases</dd></div>
+            <div><dt>Also building</dt><dd>Web interfaces and Telegram bots</dd></div>
+          </dl>
+        </div>
+        <div class="process glass reveal">
+          <h3>How I approach a project</h3>
+          <ol>
+            <li><strong>Understand the problem</strong><span>Learn who will use it and what they need to get done.</span></li>
+            <li><strong>Design the data</strong><span>Map the records and rules before writing screens.</span></li>
+            <li><strong>Build in stages</strong><span>Deliver working pieces early so feedback shapes the rest.</span></li>
+            <li><strong>Deploy and improve</strong><span>Put it online, watch how it is used and fix what gets in the way.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap contact-grid">
+        <div>
+          <header class="section-head">
+            <h2 id="contactTitle">Let's build something</h2>
+            <p>Tell me what you need. A few lines about the problem is enough to start.</p>
+          </header>
+          <ul class="channels">
+            <li><a class="channel glass" data-channel="email" href="mailto:yitbarekshiferaw0@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email</strong><small>yitbarekshiferaw0@gmail.com</small></span></a></li>
+            <li><a class="channel glass" data-channel="telegram" href="https://t.me/yitbarek443" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg><span><strong>Telegram</strong><small>@yitbarek443</small></span></a></li>
+            <li><a class="channel glass" data-channel="github" href="https://github.com/yitbarekshiferaw0-eng" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg><span><strong>GitHub</strong><small>github.com/yitbarekshiferaw0-eng</small></span></a></li>
+          </ul>
+        </div>
+
+        <form class="form glass" id="contactForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="nameError">
+              <p class="error" id="nameError"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" required aria-describedby="emailError">
+              <p class="error" id="emailError"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="service">What do you need?</label>
+            <select id="service" name="service" required aria-describedby="serviceError">
+              <option value="">Choose a service</option>
+              <option>HTML &amp; CSS website</option>
+              <option>JavaScript website</option>
+              <option>Python backend</option>
+              <option>Rust backend</option>
+              <option>Database management</option>
+              <option>Custom software</option>
+              <option>Something else</option>
+            </select>
+            <p class="error" id="serviceError"></p>
+          </div>
+          <div class="field">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="6" maxlength="1500" required aria-describedby="messageError messageCount"></textarea>
+            <div class="field-meta">
+              <p class="error" id="messageError"></p>
+              <p class="count" id="messageCount">0 / 1500</p>
+            </div>
+          </div>
+          <!-- Spam trap: people never see or fill this -->
+          <div class="trap" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+          <button type="submit" class="btn btn-primary btn-block" id="submitButton">Send message</button>
+          <div class="form-result" id="formResult" tabindex="-1" hidden>
+            <p id="formResultText"></p>
+            <textarea id="messagePreview" rows="6" readonly aria-label="Your prepared message" hidden></textarea>
+            <div class="form-result-actions">
+              <a class="btn btn-primary btn-small" id="openMail" href="#contact" hidden>Open email app</a>
+              <button type="button" class="btn btn-ghost btn-small" id="copyMessage" hidden>Copy message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> <span data-config="name">Yitbarek</span>. Built with HTML, CSS and JavaScript.</p>
+      <a class="to-top" href="#home"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js?v=202612100013" defer></script>
+  <script src="js/projects.js?v=202612100013" defer></script>
+  <script src="js/main.js?v=202612100013" defer></script>
+</body>
+</html>
